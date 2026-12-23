@@ -7,3 +7,5 @@ print("mantap")
 print("baru")
 
 print("semua")
+
+print("halu")

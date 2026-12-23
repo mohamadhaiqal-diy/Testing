@@ -6,3 +6,4 @@ print("mantap")
 
 print("baru")
 
+print("semua")

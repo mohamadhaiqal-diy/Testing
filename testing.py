@@ -11,3 +11,4 @@ print("baru")
 print("semua")
 
 print("halu")
+print("mantaps jiwa baru semua halu")

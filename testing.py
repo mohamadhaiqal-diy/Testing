@@ -2,7 +2,9 @@ print("The Days")
 print("are")
 print("best")
 
-print("mantap")
+print("mantaps")
+
+print("jiwa")
 
 print("baru")
 
